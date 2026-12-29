@@ -16,8 +16,8 @@ When adding or editing a product:
 4. Add previews under `assets/images/apps/` or `assets/images/initiatives/`.
 5. Run `node scripts/check-portfolio.mjs` and `git diff --check`, then inspect desktop and mobile layouts.
 
-The catalog order is the four Apps for Learning & Life followed by the four
-Platforms for Work. Keep names, URLs, and descriptions aligned across the HTML,
+The catalog order is the four Platforms for Work followed by the four Apps for
+Learning & Life. Keep names, URLs, and descriptions aligned across the HTML,
 JSON-LD, and `llms.txt`.
 
 NullVectorLab's child products live in `.suite-products` inside its parent card

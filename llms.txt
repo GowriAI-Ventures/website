@@ -9,20 +9,6 @@ GowriAI builds apps for learning, play, and daily discovery, alongside platforms
 ## Super Intelligence
 GowriAI builds toward Super Intelligence (SI) through focused products in retrieval, agentic workflows, security, and evaluation. The venture platform focuses on increasingly capable systems that connect reasoning, knowledge, and action, with clear measures of usefulness and reliability.
 
-## Apps for Learning & Life
-- [Bindas](https://www.bindas.si/)
-  Short English lessons, pronunciation practice, and passport-style journeys with hints in your language.
-  Web app available. Mobile apps in preview.
-- [Qwizzard](https://www.qwizzard.si/)
-  A trivia game where rarer correct answers earn higher scores, with editions for STEM, computer science, AI, security, English, and exam prep.
-  Web app available. Mobile apps in preview.
-- [AstroExpert](https://www.astroexpert.si/)
-  Birth charts, daily Panchang, and astrology-based reflections, with on-device AI support on compatible phones.
-  Available on Android. iPhone app coming soon. For ages 18+.
-- [MathZ](https://mathz.app/)
-  Interactive math lessons from Algebra to Calculus where sliders, graphs, and direct manipulation build real intuition.
-  Web app available. Mobile app coming soon.
-
 ## Platforms for Work
 - [Yantriks](https://yantriks.ai/)
   Agentic operations that learn from past team decisions, gather facts, run checks, and prepare next steps for human review.
@@ -43,6 +29,20 @@ The following products are part of the NullVectorLab cybersecurity family.
   AI vulnerability assessment and assurance for AI systems, aligned with OWASP LLM Top 10 and NIST AI RMF to identify prompt injection, data leakage, and emerging risks.
 - [RiskSonar](https://nullvectorlab.com/products/risksonar.html)
   AI-driven prioritization of open vulnerabilities and risk findings, calibrated to an organization's remediation history with explainable rankings.
+
+## Apps for Learning & Life
+- [Bindas](https://www.bindas.si/)
+  Short English lessons, pronunciation practice, and passport-style journeys with hints in your language.
+  Web app available. Mobile apps in preview.
+- [Qwizzard](https://www.qwizzard.si/)
+  A trivia game where rarer correct answers earn higher scores, with editions for STEM, computer science, AI, security, English, and exam prep.
+  Web app available. Mobile apps in preview.
+- [AstroExpert](https://www.astroexpert.si/)
+  Birth charts, daily Panchang, and astrology-based reflections, with on-device AI support on compatible phones.
+  Available on Android. iPhone app coming soon. For ages 18+.
+- [MathZ](https://mathz.app/)
+  Interactive math lessons from Algebra to Calculus where sliders, graphs, and direct manipulation build real intuition.
+  Web app available. Mobile app coming soon.
 
 ## Archive
 Earlier initiatives from the GowriAI portfolio, available in a collapsed Archive near the page footer.

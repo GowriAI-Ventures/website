@@ -11,7 +11,7 @@ const structured = scripts
   .filter(([, attributes]) => attributes.includes('application/ld+json'))
   .map(([, , body]) => JSON.parse(body));
 const catalog = structured[0].hasOfferCatalog.itemListElement;
-const names = ['Bindas', 'Qwizzard', 'AstroExpert', 'MathZ', 'Yantriks', 'Brandalytics', 'CoreCortex', 'NullVectorLab'];
+const names = ['Yantriks', 'Brandalytics', 'CoreCortex', 'NullVectorLab', 'Bindas', 'Qwizzard', 'AstroExpert', 'MathZ'];
 const fields = ({ name, url, description }) => ({ name, url, description });
 const entries = (text) => [...text.matchAll(/^- \[([^\]]+)\]\(([^)]+)\)\n  ([^\n]+)/gm)]
   .map(([, name, url, description]) => ({ name, url, description }));
@@ -20,11 +20,11 @@ const section = (start, end) => llms.split(start)[1].split(end)[0];
 assert.deepEqual(catalog.map(({ item }) => item.name), names);
 assert(catalog.every((entry, index) => entry.position === index + 1));
 assert.deepEqual(catalog.slice(0, 4).map(({ item }) => fields(item)),
-  entries(section('## Apps for Learning & Life\n', '## Platforms for Work')));
-assert.deepEqual(catalog.slice(4).map(({ item }) => fields(item)),
   entries(section('## Platforms for Work\n', '### NullVectorLab Products')));
-assert.deepEqual(catalog[7].item.hasPart.map(fields),
-  entries(section('### NullVectorLab Products\n', '## Archive')));
+assert.deepEqual(catalog.slice(4).map(({ item }) => fields(item)),
+  entries(section('## Apps for Learning & Life\n', '## Archive')));
+assert.deepEqual(catalog[3].item.hasPart.map(fields),
+  entries(section('### NullVectorLab Products\n', '## Apps for Learning & Life')));
 assert.deepEqual(structured[1].mainEntity.itemListElement.map(fields),
   entries(section('## Archive\n', '## Capabilities')));
 
@@ -35,7 +35,10 @@ assert.equal((appGrid.match(/class="phone-shell"/g) || []).length, 4);
 assert.equal((platforms.match(/<article /g) || []).length, 4);
 assert(!platforms.includes('MathZ') && !platforms.includes('Qwizzard'));
 assert(!appGrid.includes('Parametri') && !platforms.includes('Parametri'));
-assert(html.indexOf('id="apps"') < html.indexOf('id="initiatives"'));
+assert(html.indexOf('id="apps"') > html.indexOf('id="initiatives"'));
+assert(html.indexOf('id="apps"') < html.indexOf('id="partners"'));
+const platformSection = html.split('id="initiatives"')[1].split('</section>')[1];
+assert.match(platformSection, /^\s*<section class="section apps-section"/);
 assert(html.indexOf('id="archive"') > html.indexOf('id="about"'));
 assert.match(html, /<details class="archive-disclosure">/);
 assert(!html.split('<nav class="nav"')[1].split('</nav>')[0].includes('#archive'));
