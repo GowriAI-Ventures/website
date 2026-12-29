@@ -1,6 +1,6 @@
 # GowriAI
 
-GowriAI builds and backs AI products for agentic operations, brand marketing, retrieval and memory, cybersecurity, and interactive learning.
+GowriAI builds apps for learning, play, and daily discovery, alongside platforms for agentic operations, brand marketing, retrieval and memory, and cybersecurity.
 
 ## Site
 - Homepage: https://gowriai.ventures/
@@ -9,7 +9,21 @@ GowriAI builds and backs AI products for agentic operations, brand marketing, re
 ## Super Intelligence
 GowriAI builds toward Super Intelligence (SI) through focused products in retrieval, agentic workflows, security, and evaluation. The venture platform focuses on increasingly capable systems that connect reasoning, knowledge, and action, with clear measures of usefulness and reliability.
 
-## Products
+## Apps for Learning & Life
+- [Bindas](https://www.bindas.si/)
+  Short English lessons, pronunciation practice, and passport-style journeys with hints in your language.
+  Web app available. Mobile apps in preview.
+- [Qwizzard](https://www.qwizzard.si/)
+  A trivia game where rarer correct answers earn higher scores, with editions for STEM, computer science, AI, security, English, and exam prep.
+  Web app available. Mobile apps in preview.
+- [AstroExpert](https://www.astroexpert.si/)
+  Birth charts, daily Panchang, and astrology-based reflections, with on-device AI support on compatible phones.
+  Available on Android. iPhone app coming soon. For ages 18+.
+- [MathZ](https://mathz.app/)
+  Interactive math lessons from Algebra to Calculus where sliders, graphs, and direct manipulation build real intuition.
+  Web app available. Mobile app coming soon.
+
+## Platforms for Work
 - [Yantriks](https://yantriks.ai/)
   Agentic operations that learn from past team decisions, gather facts, run checks, and prepare next steps for human review.
 - [Brandalytics](https://brandalytics.ai/)
@@ -18,10 +32,6 @@ GowriAI builds toward Super Intelligence (SI) through focused products in retrie
   An evidence-first memory engine for building retrieval systems you can inspect, measure, and improve across real AI knowledge workflows.
 - [NullVectorLab](https://nullvectorlab.com/)
   AI-native cybersecurity platform and services that unify threat intelligence, AI/LLM security, human risk, and risk prioritization into one operating layer.
-- [Mathz](https://mathz.app)
-  Interactive math lessons from Algebra to Calculus where sliders, graphs, and direct manipulation build real intuition.
-- [Qwizzard](https://www.qwizzard.si/)
-  A free trivia game where rarer correct answers earn higher scores, with editions for STEM, computer science, AI, security, English, and exam prep.
 
 ### NullVectorLab Products
 The following products are part of the NullVectorLab cybersecurity family.
@@ -35,7 +45,7 @@ The following products are part of the NullVectorLab cybersecurity family.
   AI-driven prioritization of open vulnerabilities and risk findings, calibrated to an organization's remediation history with explainable rankings.
 
 ## Archive
-Earlier initiatives from the GowriAI portfolio.
+Earlier initiatives from the GowriAI portfolio, available in a collapsed Archive near the page footer.
 
 - [Parametri](https://parametri.ai/)
   Earlier work in blueprint and floor-plan intelligence, including AI-powered text extraction, object detection, and design analysis.
