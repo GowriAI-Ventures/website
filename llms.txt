@@ -1,6 +1,6 @@
 # GowriAI
 
-GowriAI builds and backs AI products for agentic operations, brand marketing, retrieval and memory, cybersecurity, interactive learning, and engineering and construction.
+GowriAI builds and backs AI products for agentic operations, brand marketing, retrieval and memory, cybersecurity, and interactive learning.
 
 ## Site
 - Homepage: https://gowriai.ventures/
@@ -9,33 +9,43 @@ GowriAI builds and backs AI products for agentic operations, brand marketing, re
 ## Super Intelligence
 GowriAI builds toward Super Intelligence (SI) through focused products in retrieval, agentic workflows, security, and evaluation. The venture platform focuses on increasingly capable systems that connect reasoning, knowledge, and action, with clear measures of usefulness and reliability.
 
-## Initiatives
+## Products
 - [Yantriks](https://yantriks.ai/)
   Agentic operations that learn from past team decisions, gather facts, run checks, and prepare next steps for human review.
 - [Brandalytics](https://brandalytics.ai/)
   A shared workspace for AI-powered brand research, campaign creation, and creative review, with brand context, guideline checks, and approvals.
 - [CoreCortex](https://corecortex.io/)
   An evidence-first memory engine for building retrieval systems you can inspect, measure, and improve across real AI knowledge workflows.
-- [ThreatVault](https://threatvault.ai)
-  Curated AI threat intelligence, adversarial technique libraries, and automated coverage analysis for teams securing AI systems.
-  In partnership with [Cesta](https://cestatech.com/).
-- [AgentFuzz](https://agentfuzz.ai)
-  AI vulnerability assessment and assurance for AI systems, aligned with OWASP LLM Top 10 and NIST AI RMF to identify prompt injection, data leakage, and emerging risks.
+- [NullVectorLab](https://nullvectorlab.com/)
+  AI-native cybersecurity platform and services that unify threat intelligence, AI/LLM security, human risk, and risk prioritization into one operating layer.
 - [Mathz](https://mathz.app)
   Interactive math lessons from Algebra to Calculus where sliders, graphs, and direct manipulation build real intuition.
 - [Qwizzard](https://www.qwizzard.si/)
   A free trivia game where rarer correct answers earn higher scores, with editions for STEM, computer science, AI, security, English, and exam prep.
+
+### NullVectorLab Products
+The following products are part of the NullVectorLab cybersecurity family.
+
+- [ThreatVault](https://nullvectorlab.com/products/threatvault.html)
+  Curated AI threat intelligence, adversarial technique libraries, and automated coverage analysis for teams securing AI systems.
+  In partnership with [Cesta](https://cestatech.com/).
+- [AgentFuzz](https://nullvectorlab.com/products/agentfuzz.html)
+  AI vulnerability assessment and assurance for AI systems, aligned with OWASP LLM Top 10 and NIST AI RMF to identify prompt injection, data leakage, and emerging risks.
+- [RiskSonar](https://nullvectorlab.com/products/risksonar.html)
+  AI-driven prioritization of open vulnerabilities and risk findings, calibrated to an organization's remediation history with explainable rankings.
+
+## Archive
+Earlier initiatives from the GowriAI portfolio.
+
 - [Parametri](https://parametri.ai/)
-  Transform blueprints and floor plans into intelligent, interactive documents with AI-powered text extraction, object detection, and design analysis.
-- [NullVectorLab](https://nullvectorlab.com/)
-  AI-native cybersecurity platform and services that unify threat intelligence, AI/LLM security, human risk, and risk prioritization into one operating layer.
+  Earlier work in blueprint and floor-plan intelligence, including AI-powered text extraction, object detection, and design analysis.
 
 ## Capabilities
 - Brand research, campaign creation, and creative review through Brandalytics
 - LLM systems and agentic workflows
 - Retrieval, search, and knowledge systems
 - Vision, document understanding, and evaluation systems
-- Applied AI product design across brand marketing, cybersecurity, interactive learning, and engineering and construction
+- Applied AI product design across brand marketing, cybersecurity, and interactive learning
 
 ## Partners
 - [Cesta Inc.](https://cestatech.com/)

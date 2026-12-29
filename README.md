@@ -15,6 +15,14 @@ When adding or editing a product:
 3. Update its entry in `llms.txt`, keeping the name, URL, description, and order consistent.
 4. Add any preview image under `assets/images/initiatives/` and check `git diff --check`.
 
+NullVectorLab's child products live in `.suite-products` inside its parent card
+and in the parent's JSON-LD `hasPart` array. Keep their names, links, descriptions,
+and order aligned with the NullVectorLab Products section in `llms.txt`.
+
+Archived projects live in `#archive-grid`, the separate Archive `CollectionPage`
+JSON-LD, and the Archive section in `llms.txt`. Keep archived projects outside the
+active `hasOfferCatalog` and `#initiative-grid`.
+
 Keep the page description, social descriptions, organization description, and hero
 copy aligned with the portfolio. `llms.txt` is supplementary documentation;
 the HTML remains the primary source of public content.
