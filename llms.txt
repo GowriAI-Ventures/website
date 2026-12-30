@@ -60,17 +60,23 @@ Earlier initiatives from the GowriAI portfolio, available in a collapsed Archive
 ## Partners
 - [Cesta Inc.](https://cestatech.com/)
   In partnership with Cesta Inc., a technology company working across AI, software development, and cybersecurity.
+- [JFrog](https://jfrog.com/)
+  In partnership with JFrog, a platform for software supply chain management and DevSecOps.
+
+## Associated Entity
+- [CloudCosmos](https://cloudcosmos.tech/)
+  Our associated services company for SI / AI, modernization, and platform engineering. Displayed separately below Partners.
 
 ## About Us
 GowriAI builds and backs AI-powered products and businesses. We combine product development, technical expertise, and investment to grow a portfolio of initiatives, developed directly and through partnerships.
 
 ### Leadership
-- Manoj Bharadwaj, CEO
-- Aarti Bharadwaj, COO
+- Manoj, CEO
+- Aarti, COO
 
 Manoj and Aarti also co-founded [CloudCosmos](https://cloudcosmos.tech/), the associated services company, while GowriAI remains the product and venture platform.
 
 ### Associates
-- Ahi Bharadwaj, Brand & Marketing Strategist
+- Ahi, Brand & Marketing Strategist
   Oversees brand and marketing strategy for GowriAI and all its initiatives, with a special focus on Brandalytics.
   LinkedIn: https://www.linkedin.com/in/ahi-bharadwaj/

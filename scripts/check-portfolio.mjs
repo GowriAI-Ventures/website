@@ -44,6 +44,27 @@ assert.match(html, /<details class="archive-disclosure">/);
 assert(!html.split('<nav class="nav"')[1].split('</nav>')[0].includes('#archive'));
 assert.match(appGrid, /Mobile app coming soon/);
 assert.equal((appGrid.match(/Mobile apps in preview/g) || []).length, 2);
+assert.equal((appGrid.match(/class="app-preview-label">Web preview/g) || []).length, 4);
+for (const name of ['bindas', 'qwizzard', 'astroexpert', 'mathz']) {
+  assert(appGrid.includes(`${name}-home-20261229.jpg`), `Missing refreshed homepage: ${name}`);
+}
+for (const name of ['yantriks', 'brandalytics']) {
+  assert(platforms.includes(`${name}-home-20261229.jpg`), `Missing refreshed platform homepage: ${name}`);
+}
+const partners = html.split('id="partners"')[1].split('</section>')[0];
+assert.equal((partners.match(/class="partner-card"/g) || []).length, 2);
+assert.match(partners, /href="https:\/\/jfrog.com\/"/);
+assert.match(partners, /assets\/images\/jfrog-logo.svg/);
+assert.match(partners, /id="associated-entity"/);
+assert.match(partners, /Associated entity/);
+assert.match(partners, /href="https:\/\/cloudcosmos.tech\/"/);
+assert.deepEqual(entries(section('## Partners\n', '## Associated Entity')).map(({ name }) => name), ['Cesta Inc.', 'JFrog']);
+assert.equal(html.includes('Bharadwaj'), false);
+assert.equal(llms.includes('Bharadwaj'), false);
+for (const name of ['Manoj', 'Aarti', 'Ahi']) {
+  assert(html.includes(`<h4>${name}</h4>`));
+  assert(html.includes(`aria-label="${name} LinkedIn"`));
+}
 
 for (const [, src] of html.matchAll(/<img[^>]+src="([^"]+)"/g)) {
   assert(existsSync(new URL(src, root)), `Missing image: ${src}`);
@@ -58,4 +79,4 @@ for (const [, attributes, body] of scripts) {
 }
 assert.equal(scripts.filter(([, a]) => a.includes('cloud.umami.is/script.js')).length, 1);
 assert.equal(scripts.filter(([, a]) => a.includes('static.cloudflareinsights.com/beacon.min.js')).length, 1);
-console.log('Portfolio checks passed: four apps, four platforms, NVL children, subtle archive, local images, and both analytics trackers.');
+console.log('Portfolio checks passed: refreshed app homepages, partners, associated entity, first names, catalog, archive, and analytics.');

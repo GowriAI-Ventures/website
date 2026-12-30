@@ -30,16 +30,29 @@ the separate Archive `CollectionPage` JSON-LD, and the Archive section in
 
 ## App Previews
 
-App icons come from the corresponding product repositories. Bindas and Qwizzard
-use captures of their public mobile web homepages. MathZ shows its public
-quadratic-explorer lesson in a mobile browser. These three are labeled Web
-preview. AstroExpert uses the existing `website/public/screens/en-home.webp` app
-capture from its product repository, documented there as a synthetic preview.
+App icons come from the corresponding product repositories. All four app cards
+use 390 x 820 captures of their public website homepages, labeled Web preview.
+The current captures were refreshed on December 29, 2026. Date the filenames
+when refreshing them so browsers receive the new images after deployment.
+Yantriks and Brandalytics use 1280 x 800 captures of their current full-width
+public homepages in the Platforms for Work cards, refreshed on the same date.
 
 Availability labels distinguish public web apps, mobile previews, and planned
 releases. AstroExpert's website confirms Android availability and an upcoming
 iPhone app. App actions lead to the product websites so each product can manage
 its own store links. Recheck availability when updating the cards.
+
+## Partners and Associated Entity
+
+Cesta and JFrog appear in the Partners grid. The JFrog logo is the unmodified
+green asset from [JFrog's official brand guidelines](https://brand.jfrog.com/),
+served locally as `assets/images/jfrog-logo.svg` on a white background.
+Keep partner wording general unless a specific program or tier is confirmed.
+CloudCosmos appears in its own Associated entity block immediately below the
+partner cards. Keep its relationship wording aligned with `llms.txt`.
+
+Team names use first names in visible text and accessible labels. Preserve
+LinkedIn profile URLs for visitors who want full professional details.
 
 Keep the page description, social descriptions, organization description, and hero
 copy aligned with the portfolio. `llms.txt` is supplementary documentation;
