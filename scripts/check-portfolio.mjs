@@ -5,6 +5,13 @@ import { Script } from 'node:vm';
 
 const root = new URL('../', import.meta.url);
 const html = readFileSync(new URL('index.html', root), 'utf8');
+const manifest = JSON.parse(readFileSync(new URL('site.webmanifest', root), 'utf8'));
+assert.match(html, /--bg: #ffffff;/);
+assert.match(html, /--panel: #ffffff;/);
+assert.match(html, /\.page\s*\{\s*width: 100%;/);
+assert.equal(html.includes('--max-width'), false);
+assert.equal(manifest.background_color, '#ffffff');
+assert.equal(manifest.theme_color, '#ffffff');
 const llms = readFileSync(new URL('llms.txt', root), 'utf8');
 const scripts = [...html.matchAll(/<script([^>]*)>([\s\S]*?)<\/script>/g)];
 const structured = scripts

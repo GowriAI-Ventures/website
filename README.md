@@ -3,6 +3,12 @@
 Static website deployed through GitHub Pages. Run `make serve` to preview at
 http://localhost:8000. No build step is required.
 
+## Layout
+
+The page uses full-width sections on a pure white background, with responsive
+side gutters instead of a centered maximum-width container. Product preview
+accents remain specific to each app. Keep the manifest and theme color white.
+
 ## Updating the Portfolio
 
 Product, capability, and leadership cards are served directly in `index.html`

@@ -22,7 +22,7 @@
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="application-name" content="GowriAI" />
-  <meta name="theme-color" content="#fbfbf8" />
+  <meta name="theme-color" content="#ffffff" />
   <meta name="format-detection" content="telephone=no" />
   <meta name="geo.region" content="US" />
   <meta name="geo.placename" content="United States" />
@@ -193,16 +193,16 @@
   </script>
   <style>
     :root {
-      --bg: #fbfbf8;
+      --bg: #ffffff;
       --surface: #ffffff;
       --line: #e8e8e8;
       --text: #111111;
       --muted: #666666;
       --subtle: #8a8a8a;
       --accent: #111111;
-      --panel: #fafafa;
+      --panel: #ffffff;
       --radius: 24px;
-      --max-width: 1180px;
+      --gutter: clamp(24px, 4vw, 88px);
     }
 
     * {
@@ -233,8 +233,8 @@
     }
 
     .page {
-      width: min(calc(100% - 40px), var(--max-width));
-      margin: 0 auto;
+      width: 100%;
+      margin: 0;
     }
 
     .topbar {
@@ -242,7 +242,7 @@
       align-items: center;
       justify-content: space-between;
       gap: 24px;
-      padding: 22px 0;
+      padding: 22px var(--gutter);
       border-bottom: 1px solid var(--line);
     }
 
@@ -275,7 +275,7 @@
     }
 
     .hero {
-      padding: 84px 0 72px;
+      padding: 84px var(--gutter) 72px;
       border-bottom: 1px solid var(--line);
     }
 
@@ -290,24 +290,21 @@
 
     h1 {
       margin: 0;
-      max-width: 10ch;
-      font-size: clamp(3.2rem, 8vw, 6.8rem);
-      line-height: 0.93;
-      letter-spacing: -0.07em;
+      max-width: 19ch;
+      font-size: clamp(3.2rem, 6vw, 6.5rem);
+      line-height: 0.99;
+      letter-spacing: -0.06em;
       font-weight: 700;
     }
 
     .hero-grid {
-      display: grid;
-      grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.7fr);
-      gap: 40px;
-      align-items: end;
+      display: block;
       margin-top: 28px;
     }
 
     .lead {
       margin: 0;
-      max-width: 58ch;
+      max-width: 72ch;
       color: var(--muted);
       font-size: 1.1rem;
       line-height: 1.8;
@@ -345,7 +342,7 @@
     }
 
     .section {
-      padding: 52px 0;
+      padding: 64px var(--gutter);
       border-bottom: 1px solid var(--line);
     }
 
@@ -524,7 +521,7 @@
 
     .phone-shell {
       display: block;
-      width: min(100%, 184px);
+      width: min(100%, 228px);
       margin-bottom: -14px;
       overflow: hidden;
       border: 5px solid #252a28;
@@ -633,7 +630,7 @@
       overflow: hidden;
       border: 1px solid var(--line);
       border-radius: 18px;
-      background: #f6f6f4;
+      background: var(--surface);
       box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7);
       position: relative;
     }
@@ -953,7 +950,7 @@
       justify-content: space-between;
       gap: 20px;
       flex-wrap: wrap;
-      padding: 22px 0 40px;
+      padding: 22px var(--gutter) 40px;
       color: var(--muted);
       font-size: 0.94rem;
     }
@@ -989,9 +986,7 @@
       .app-grid { grid-template-columns: 1fr; }
       .partners-grid { grid-template-columns: 1fr; }
 
-      .page {
-        width: min(calc(100% - 24px), var(--max-width));
-      }
+      :root { --gutter: 16px; }
 
       .topbar,
       .footer {
@@ -1000,7 +995,7 @@
       }
 
       .hero {
-        padding: 56px 0 52px;
+        padding: 56px var(--gutter) 52px;
       }
 
       h1 {
