@@ -58,6 +58,7 @@ assert.match(partners, /assets\/images\/jfrog-logo.svg/);
 assert.match(partners, /id="associated-entity"/);
 assert.match(partners, /Associated entity/);
 assert.match(partners, /href="https:\/\/cloudcosmos.tech\/"/);
+assert.match(partners, /class="associated-entity-logo"[^>]+src=".\/assets\/images\/cloudcosmos-logo.png"/);
 assert.deepEqual(entries(section('## Partners\n', '## Associated Entity')).map(({ name }) => name), ['Cesta Inc.', 'JFrog']);
 assert.equal(html.includes('Bharadwaj'), false);
 assert.equal(llms.includes('Bharadwaj'), false);
