@@ -48,6 +48,7 @@ const platformSection = html.split('id="initiatives"')[1].split('</section>')[1]
 assert.match(platformSection, /^\s*<section class="section apps-section"/);
 assert(html.indexOf('id="archive"') > html.indexOf('id="about"'));
 assert.match(html, /<details class="archive-disclosure">/);
+assert.match(html, /\.archive-section\s*\{\s*max-width: 660px;\s*margin-inline: var\(--gutter\);/);
 assert(!html.split('<nav class="nav"')[1].split('</nav>')[0].includes('#archive'));
 assert.match(appGrid, /Mobile app coming soon/);
 assert.equal((appGrid.match(/Mobile apps in preview/g) || []).length, 2);
